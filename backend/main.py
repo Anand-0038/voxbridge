@@ -12,6 +12,8 @@ To run the server:
 import sys
 
 
+import utils.transport
+import utils.session
 def main():
     """Entry point that redirects to the correct uvicorn command."""
     print("VoxBridge Backend")

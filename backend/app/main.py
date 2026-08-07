@@ -307,6 +307,8 @@ async def health_check():
     """Enhanced health check with dependency validation."""
     from app.utils.genai_client import GenAIClient
     
+import utils.transport
+import utils.session
     health_status = {
         "status": "healthy",
         "database": "unknown",
